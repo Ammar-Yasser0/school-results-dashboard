@@ -2,7 +2,7 @@
 
 **How a school can spot the class that needs intervention in 30 seconds.**
 
-![Overview page](images/overview.png)
+![Overview page](images/case_study_page-1.png)
 
 ## The Problem
 Results for **218 students** across **9 classes**, **3 assessments** and **5 subjects** were scattered across separate Excel files. School leadership needed fast answers to three questions:
