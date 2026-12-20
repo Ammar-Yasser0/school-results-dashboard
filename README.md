@@ -23,7 +23,7 @@ Results for **218 students** across **9 classes**, **3 assessments** and **5 sub
 | Math is the weakest subject school-wide, across several classes | **70.4** average |
 | Absence is not the cause: follow-up students attend 93.5% vs. 93.2% for the rest | correlation **0.06** |
 
-![Classes and subjects page](images/classes.png)
+![Classes and subjects page](images/case_study_page-2.png)
 
 ## Recommendations
 1. **2C:** a 4-week remedial plan across all subjects, re-measured at the next assessment.
