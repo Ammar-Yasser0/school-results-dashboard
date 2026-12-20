@@ -32,7 +32,9 @@ Results for **218 students** across **9 classes**, **3 assessments** and **5 sub
 
 ## Files
 - `P1_School_Results.pbix`: the Power BI report
-- `P1_Case_Study_EN.pdf`: 2-page case study
+- `P1_Case_Study_EN.pdf`: 2-page case study (English)
+- `P1_Case_Study.pdf`: 2-page case study (Arabic)
+- `practice_students.csv`, `practice_school_assessments.csv`: the synthetic data
 
 ## Tools
 Power BI · Power Query · DAX · Star Schema
